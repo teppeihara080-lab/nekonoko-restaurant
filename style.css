@@ -105,6 +105,8 @@ img {
 
 .site-title {
   font-family: "Yuji Syuku", serif;
+  /* Yuji Syukuは400のみのため、h1初期のboldによる疑似ボールド（文字の掠れ）を防ぐ */
+  font-weight: 400;
   font-size: 1.5rem;
   line-height: 1.3;
   margin-bottom: 8px;
@@ -187,6 +189,7 @@ img {
 
 .hero-title {
   font-family: "Yuji Syuku", serif;
+  font-weight: 400;
   font-size: clamp(1.5rem, 4vw, 2.75rem);
   line-height: 1.3;
   margin-bottom: 8px;
@@ -219,6 +222,8 @@ img {
 
 .section-heading {
   font-family: "Yuji Syuku", serif;
+  /* Yuji Syukuは400のみのため、h2初期のboldによる疑似ボールド（文字の掠れ）を防ぐ */
+  font-weight: 400;
   font-size: clamp(1.375rem, 2.5vw, 1.75rem);
   line-height: 1.4;
   letter-spacing: 0.06em;
